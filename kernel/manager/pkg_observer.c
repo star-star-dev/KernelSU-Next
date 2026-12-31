@@ -48,6 +48,10 @@ static void ksu_track_throne_tw_func(struct callback_head *cb)
 #ifdef CONFIG_KSU_SUSFS
 	/* renew the getpriority uid bitmap filter */
 	susfs_parse_priority_app_strings();
+#ifdef CONFIG_KSU_SUSFS_SUS_PATH
+	/* renew the sus path uid bitmap filter */
+	susfs_parse_sus_path_app_strings();
+#endif // #ifdef CONFIG_KSU_SUSFS_SUS_PATH
 #endif // #ifdef CONFIG_KSU_SUSFS
 }
 
