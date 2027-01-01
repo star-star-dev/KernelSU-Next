@@ -153,7 +153,7 @@ endif
 # ---------------------------------------------------------------------------
 # Fork release iteration for this branch is intentionally NOT appended to the
 # tag. The reported tag follows upstream verbatim (e.g.
-# v3.4.2-legacy-susfs-v230); only the kernel tree's own version identifies a
+# v3.5.0-legacy-susfs-v230); only the kernel tree's own version identifies a
 # fork rebuild. KSU_VERSION is a versionCode the manager compares against its
 # own, so appending digits inflated it past the manager's value
 # (33320 -> 333201), which made the manager warn that it was out of date.

@@ -35,7 +35,7 @@ Three separate numbers, deliberately not tied to each other:
 3. `KERNEL_SU_UAPI_VERSION` (`uapi/supercall.h`) — the UAPI contract version.
    The manager requires `kernelUAPIVersion == managerUAPIVersion` to be
    considered full-featured, so this must match the manager build. It is
-   currently pinned to 5 for the v3.4.x manager; do not change it unless the
+   currently pinned to 7 for the v3.5.x manager; do not change it unless the
    manager is updated in lockstep.
 
 ## The reported tag must resolve from this branch
